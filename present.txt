@@ -4,5 +4,6 @@ Rahul Absent
 Ram present
 Karan Absent
 Ankit Absent
-Shivam present
-Amit Absent
+Shivam present 
+Amit Absent    
+  
